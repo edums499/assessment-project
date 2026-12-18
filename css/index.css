@@ -1,0 +1,67 @@
+body {
+  /* margin: 0; */
+  /* padding: 0; */
+  background-color: rgb(23, 32, 24);
+  color: white;
+
+  font-family: "Poppins", sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navbar nav a {
+  justify-content: space-around;
+  margin: 0 10px;
+  text-align: center;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+.navbar button:first-child {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+.navbar button:last-child {
+  background-color: white;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+.maincontent {
+  text-align: center;
+  padding: 55px 20px 65px;
+}
+
+.searchbar input {
+  width: 70%;
+  height: 20px;
+  padding: 10px 20px;
+  border: 0.5px rgb(230, 219, 219) solid;
+  border-radius: 10px;
+}
+
+.cardsection {
+  display: flex;
+
+  justify-content: space-evenly;
+}
+.card img {
+  height: 200px;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.downsection {
+  text-align: center;
+}
